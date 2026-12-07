@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de demostración de Perfume Plug México.">
+<title>Perfume Plug | Perfumería de nicho</title>
+<link rel="stylesheet" href="estilos.css"><script defer src="catalogo.js"></script><script defer src="tienda.js"></script>
+</head>
+<body>
+<div class="shipping">Envíos a todo México · Demostración</div>
+<header><nav aria-label="Tienda"><a href="#catalogo">Perfumes</a><a href="#decants">Decants</a></nav><a class="wordmark" href="#">PERFUME PLUG</a><nav aria-label="Herramientas"><a href="#busqueda">Buscar</a><button id="open-cart">Bolsa <span id="count">0</span></button></nav></header>
+<main id="store">
+<section class="hero"><div><p>PERFUME PLUG MÉXICO</p><h1>Perfumería<br>de nicho</h1><a class="button" href="#catalogo">Explorar catálogo</a></div><img src="perfume-1.png" alt="Castley de Parfums de Marly con su caja"></section>
+<section class="wrap"><h2>Explora por marca</h2><div id="brands" class="brands"></div></section>
+<section class="wrap" id="catalogo"><h2>Catálogo</h2><form class="filters" id="search-form"><label>Busca un perfume<input id="busqueda" type="search" placeholder="Nombre, marca o perfil olfativo"></label><label>Marca<select id="brand"><option value="">Todas</option></select></label><button>Buscar</button></form><p id="results" aria-live="polite"></p><div id="products" class="grid"></div></section>
+<section id="decants" class="wrap banner"><h2>Prueba antes de elegir</h2><p>Explora los perfumes disponibles en formato decant de prueba.</p><button id="decant-filter">Ver decants</button></section>
+</main>
+<main id="admin" class="wrap" hidden><h1>Panel administrativo</h1><p>Demo local. Las métricas corresponden a la actividad de este navegador que aceptó compartir su sesión. Los importes son de prueba.</p><div id="metrics" class="metrics"></div><section><h2>Interés y ventas por perfume</h2><div id="ranking"></div></section><section><h2>Pedidos</h2><div id="orders"></div></section><section><h2>Inventario</h2><div id="inventory"></div></section><section><h2>Actividad reciente</h2><div id="activity"></div><button id="export">Exportar actividad</button></section><section><h2>Cuentas</h2><p>Dueño · métricas y ajustes de catálogo.</p><p>Vendedor · seguimiento de pedidos.</p><p>Perfiles ilustrativos. La autenticación requiere el servidor de producción.</p></section></main>
+<footer><span>Perfume Plug México</span><label><input id="consent" type="checkbox"> Compartir actividad de esta demo (guardada en este navegador)</label><a href="#panel">Panel demo</a><a href="https://www.instagram.com/perfumeplug.mx/">Instagram</a></footer>
+<dialog id="modal"><div class="dialog-head"><button id="close" type="button" aria-label="Cerrar">✕</button></div><div id="dialog-body"></div></dialog>
+<div id="notice" role="status"></div>
+</body></html>
+
